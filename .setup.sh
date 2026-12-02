@@ -447,11 +447,10 @@ phase_shell() {
   # Referenced by .bashrc's PATH block; harmless if it stays empty.
   run mkdir -p "$HOME/bin" "$HOME/.local/bin"
 
-  # yazi plugins are tracked in the repo, so a checkout already restores them.
-  # This only pulls them forward to the revisions in package.toml.
+  # yazi plugins are not tracked; package.toml pins each one by rev + hash.
   if have ya && [[ -f $HOME/.config/yazi/package.toml ]]; then
     info "syncing yazi plugins"
-    run ya pkg install >/dev/null 2>&1 || warn "ya pkg install reported an issue (plugins are tracked, so this is non-fatal)"
+    run ya pkg install >/dev/null 2>&1 || fail "ya pkg install"
   fi
 
   if have zsh && [[ ${SHELL:-} != *zsh && ${SHELL:-} != *bash ]]; then

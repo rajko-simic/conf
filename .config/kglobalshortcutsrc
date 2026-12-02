@@ -25,9 +25,9 @@ _k_friendly_name=Super Productivity
 413947BB0F54834934DC9B3046B8DEA2-=none,none,Electron shortcut\s
 _k_friendly_name=Bruno
 
-[kaccess]
-Toggle Screen Reader On and Off=Meta+Alt+S,Meta+Alt+S,Toggle Screen Reader On and Off
-_k_friendly_name=Accessibility
+[io.vikunja.Vikunja]
+9307B2BADA30E5587975525C98B604B1-Ctrl+Shift+A=Ctrl+Shift+A,Ctrl+Shift+A,vikunja-desktop shortcut: Ctrl+Shift+A
+_k_friendly_name=Vikunja
 
 [kmix]
 _k_friendly_name=Audio Volume
@@ -68,11 +68,12 @@ FluidtileToggleWindowBlocklist=Meta+F,none,Fluid tile | Toggle window to blockli
 Grid View=Meta+G,Meta+G,Toggle Grid View
 Increase Opacity=none,none,Increase Opacity of Active Window by 5%
 Kill Window=Meta+Ctrl+Esc,Meta+Ctrl+Esc,Kill Window
-KrohnkiteBTreeLayout=none,none,Krohnkite: BTree Layout
-KrohnkiteColumnsLayout=none,none,Krohnkite: Columns Layout
+KrohnkiteBTreeLayout=none,none,Krohnkite: Select Layout - BTree
+KrohnkiteCascadeLayout=none,none,Krohnkite: Select Layout - Cascade
+KrohnkiteColumnsLayout=none,none,Krohnkite: Select Layout - Columns
 KrohnkiteDecrease=Meta+D,none,Krohnkite: Decrease
 KrohnkiteFloatAll=Meta+Shift+F,none,Krohnkite: Toggle Float All
-KrohnkiteFloatingLayout=none,none,Krohnkite: Floating Layout
+KrohnkiteFloatingLayout=none,none,Krohnkite: Select Layout - Floating
 KrohnkiteFocusDown=Meta+J\tMeta+Down,none,Krohnkite: Focus Down
 KrohnkiteFocusLeft=Meta+H\tMeta+Left,none,Krohnkite: Focus Left
 KrohnkiteFocusNext=Meta+.,none,Krohnkite: Focus Next
@@ -81,10 +82,14 @@ KrohnkiteFocusRight=Meta+L\tMeta+Right,none,Krohnkite: Focus Right
 KrohnkiteFocusUp=Meta+K\tMeta+Up,none,Krohnkite: Focus Up
 KrohnkiteGrowHeight=Meta+Ctrl+J,none,Krohnkite: Grow Height
 KrohnkiteIncrease=Meta+I,none,Krohnkite: Increase
-KrohnkiteMonocleLayout=none,none,Krohnkite: Monocle Layout
+KrohnkiteLayoutChooser=none,none,Krohnkite: Layout Chooser
+KrohnkiteLowerSurfaceCapacity=none,none,Krohnkite: Lower Surface Capacity
+KrohnkiteMeta=none,none,Krohnkite: Alter Register
+KrohnkiteMonocleLayout=none,none,Krohnkite: Select Layout - Monocle
 KrohnkiteNextLayout=none,none,Krohnkite: Next Layout
 KrohnkitePreviousLayout=none,none,Krohnkite: Previous Layout
-KrohnkiteQuarterLayout=none,none,Krohnkite: Quarter Layout
+KrohnkiteQuarterLayout=none,none,Krohnkite: Select Layout - Quarter
+KrohnkiteRaiseSurfaceCapacity=none,none,Krohnkite: Raise Surface Capacity
 KrohnkiteRotate=Meta+R,none,Krohnkite: Rotate
 KrohnkiteRotatePart=Meta+Shift+R,none,Krohnkite: Rotate Part
 KrohnkiteSetMaster=Meta+Return,none,Krohnkite: Set master
@@ -94,35 +99,35 @@ KrohnkiteShiftRight=Meta+Shift+L,none,Krohnkite: Move Right
 KrohnkiteShiftUp=Meta+Shift+K,none,Krohnkite: Move Up/Prev
 KrohnkiteShrinkHeight=Meta+Ctrl+K,none,Krohnkite: Shrink Height
 KrohnkiteShrinkWidth=Meta+Ctrl+H,none,Krohnkite: Shrink Width
-KrohnkiteSpiralLayout=none,none,Krohnkite: Spiral Layout
-KrohnkiteSpreadLayout=none,none,Krohnkite: Spread Layout
-KrohnkiteStackedLayout=none,none,Krohnkite: Stacked Layout
-KrohnkiteStairLayout=none,none,Krohnkite: Stair Layout
-KrohnkiteTileLayout=none,none,Krohnkite: Tile Layout
+KrohnkiteSpiralLayout=none,none,Krohnkite: Select Layout - Spiral
+KrohnkiteSpreadLayout=none,none,Krohnkite: Select Layout - Spread
+KrohnkiteStackedLayout=none,none,Krohnkite: Select Layout - Stacked
+KrohnkiteStairLayout=none,none,Krohnkite: Select Layout - Stair
+KrohnkiteTileLayout=none,none,Krohnkite: Select Layout - Tile
 KrohnkiteToggleFloat=Meta+F,none,Krohnkite: Toggle Float
-KrohnkiteTreeColumnLayout=none,none,Krohnkite: Three Column Layout
+KrohnkiteTreeColumnLayout=none,none,Krohnkite: Select Layout -  Three Column
 KrohnkitegrowWidth=Meta+Ctrl+L,none,Krohnkite: Grow Width
 KrohnkitetoggleDock=none,none,Krohnkite: Toggle Dock
 MinimizeAll=Meta+Shift+D,none,Minimize all windows
 MinimizeAllActiveScreen=none,none,Minimize all windows in active screen
 Mouse Tiler: Auto Tiler - Block Toggle=none,none,Mouse Tiler: Auto Tiler - Block Toggle
 Mouse Tiler: Auto Tiler - Decrease Scroll Position=none,none,Mouse Tiler: Auto Tiler - Scroll To Previous Window
-Mouse Tiler: Auto Tiler - Increase Scroll Position=Ctrl+Alt+Right,none,Mouse Tiler: Auto Tiler - Scroll To Next Window
-Mouse Tiler: Change Mode=Meta+Ctrl+Space,none,Mouse Tiler: Change Mode
-Mouse Tiler: Change To Next Auto Tiler=Ctrl+Alt+C,none,Mouse Tiler: Change To Next Auto Tiler
+Mouse Tiler: Auto Tiler - Increase Scroll Position=none,none,Mouse Tiler: Auto Tiler - Scroll To Next Window
+Mouse Tiler: Change Mode=none,none,Mouse Tiler: Change Mode
+Mouse Tiler: Change To Next Auto Tiler=none,none,Mouse Tiler: Change To Next Auto Tiler
 Mouse Tiler: Change To Previous Auto Tiler=none,none,Mouse Tiler: Change To Previous Auto Tiler
-Mouse Tiler: Show All/Toggle Span=Ctrl+Space,none,Mouse Tiler: Show All/Toggle Span
-Mouse Tiler: Show Config=Ctrl+.,none,Mouse Tiler: Show Config
-Mouse Tiler: Toggle Auto Tile For Active Window=Ctrl+Alt+A,none,Mouse Tiler: Toggle Auto Tile For Active Window
-Mouse Tiler: Toggle Center In Tile=Meta+Ctrl+C,none,Mouse Tiler: Toggle Center In Tile
-Mouse Tiler: Toggle Input Type=Ctrl+Alt+I,none,Mouse Tiler: Toggle Input Type
+Mouse Tiler: Show All/Toggle Span=none,none,Mouse Tiler: Show All/Toggle Span
+Mouse Tiler: Show Config=none,none,Mouse Tiler: Show Config
+Mouse Tiler: Toggle Auto Tile For Active Window=none,none,Mouse Tiler: Toggle Auto Tile For Active Window
+Mouse Tiler: Toggle Center In Tile=none,none,Mouse Tiler: Toggle Center In Tile
+Mouse Tiler: Toggle Input Type=none,none,Mouse Tiler: Toggle Input Type
 Mouse Tiler: Toggle Move To Previous Virtual Desktop=none,none,Mouse Tiler: Toggle Move To Previous Virtual Desktop
-Mouse Tiler: Toggle Tiling Suggestions=Meta+Ctrl+S,none,Mouse Tiler: Toggle Tiling Suggestions
-Mouse Tiler: Toggle Visibility=Meta+Space,none,Mouse Tiler: Toggle Visibility
+Mouse Tiler: Toggle Tiling Suggestions=none,none,Mouse Tiler: Toggle Tiling Suggestions
+Mouse Tiler: Toggle Visibility=none,none,Mouse Tiler: Toggle Visibility
 Move Tablet to Next LogicalOutput=none,none,Move the tablet to the next output
 Move Tablet to Next Output=none,none,Move the tablet to the next output
-MoveMouseToCenter=Meta+F6,Meta+F6,Move Mouse to Center
-MoveMouseToFocus=Meta+F5,Meta+F5,Move Mouse to Focus
+MoveMouseToCenter=Meta+F6,Meta+F6,Center Pointer in Screen
+MoveMouseToFocus=Meta+F5,Meta+F5,Center Pointer in Focused Window
 MoveZoomDown=none,none,Move Zoomed Area Downwards
 MoveZoomLeft=none,none,Move Zoomed Area to Left
 MoveZoomRight=none,none,Move Zoomed Area to Right
@@ -203,6 +208,7 @@ Switch to Screen Below=none,none,Switch to Screen Below
 Switch to Screen to the Left=none,none,Switch to Screen to the Left
 Switch to Screen to the Right=none,none,Switch to Screen to the Right
 Toggle Night Color=none,none,Suspend/Resume Night Light
+Toggle Show Compositing=none,none,Toggle “Show Compositing” effect
 Toggle Window Raise/Lower=none,none,Toggle Window Raise/Lower
 ToggleMouseClick=none,Meta+*,Toggle Mouse Click Animation
 TrackMouse=none,none,Track mouse
@@ -305,6 +311,36 @@ view_actual_size=none,Meta+0,Zoom to Actual Size
 view_zoom_in=Meta++\tMeta+=,Meta++\tMeta+=,Zoom In
 view_zoom_out=Meta+-,Meta+-,Zoom Out
 
+[kwin][$InverseAction]
+Cycle Overview=Cycle Overview Opposite
+Increase Opacity=Decrease Opacity
+MoveZoomDown=MoveZoomUp
+MoveZoomRight=MoveZoomLeft
+Switch One Desktop Up=Switch One Desktop Down
+Switch One Desktop to the Right=Switch One Desktop to the Left
+Switch Window Right=Switch Window Left
+Switch Window Up=Switch Window Down
+Switch to Next Screen=Switch to Previous Screen
+Switch to Previous Desktop=Switch to Next Desktop
+Switch to Screen Below=Switch to Screen Above
+Switch to Screen to the Right=Switch to Screen to the Left
+Walk Through Windows=Walk Through Windows (Reverse)
+Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
+Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
+Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
+Window Grow Vertical=Window Shrink Vertical
+Window Lower=Window Raise
+Window One Desktop Down=Window One Desktop Up
+Window One Desktop to the Left=Window One Desktop to the Right
+Window One Screen Down=Window One Screen Up
+Window One Screen to the Right=Window One Screen to the Left
+Window Pack Right=Window Pack Left
+Window Pack Up=Window Pack Down
+Window Shrink Horizontal=Window Grow Horizontal
+Window to Previous Desktop=Window to Next Desktop
+Window to Previous Screen=Window to Next Screen
+view_zoom_in=view_zoom_out
+
 [mediacontrol]
 _k_friendly_name=Media Controller
 mediavolumedown=none,none,Media volume down
@@ -340,6 +376,8 @@ powerProfile=Battery,Battery\tMeta+B,Switch Power Profile
 Slideshow Wallpaper Next Image=none,none,Next Wallpaper Image
 _k_friendly_name=plasmashell
 activate application launcher=Meta+A,Meta\tAlt+F1,Activate Application Launcher
+activate next task manager entry=Meta+Ctrl+PgDown,Meta+Ctrl+PgDown,Activate Next Task Manager Entry
+activate previous task manager entry=Meta+Ctrl+PgUp,Meta+Ctrl+PgUp,Activate Previous Task Manager Entry
 activate task manager entry 1=none,Meta+1,Activate Task Manager Entry 1
 activate task manager entry 10=none,none,Activate Task Manager Entry 10
 activate task manager entry 2=none,Meta+2,Activate Task Manager Entry 2
@@ -356,18 +394,24 @@ activate widget 1203=Meta+Shift+V,none,Activate KVitals Widget
 activate widget 1348=Meta+Shift+A,none,Activate Audio Volume Widget
 activate widget 1385=Meta+Shift+A,none,Activate Audio Volume Widget
 activate widget 1399=Meta+Shift+V,none,Activate KVitals Widget
+activate widget 1430=Meta+Shift+A,none,Activate Audio Volume Widget
+activate widget 1438=Meta+Shift+V,none,Activate KVitals Widget
+activate widget 1469=Meta+Shift+A,none,Activate Audio Volume Widget
+activate widget 1477=Meta+Shift+V,none,Activate KVitals Widget
 activate widget 255=none,none,Activate Digital Clock Widget
 activate widget 854=none,none,Activate Application Launcher Widget
 activate widget 895=none,none,Activate Calendar with Agenda Widget
 activate widget 914=none,none,Activate Advanced Radio Player Widget
 clear history=none,none,Clear Notification History
 clear-history=none,none,Clear Clipboard History
-clipboard_action=Meta+Ctrl+X,Meta+Ctrl+X,Automatic Action Popup Menu
+clipboard_action=none,none,Toggle Automatic Popping Up of Action Menu
 cycle-panels=Meta+Alt+P,Meta+Alt+P,Move keyboard focus between panels
 cycleNextAction=none,none,Next History Item
 cyclePrevAction=none,none,Previous History Item
 edit_clipboard=none,none,Edit Contents…
 manage activities=none,Meta+Q,Show Activity Switcher
+move active task to left=Meta+Ctrl+Shift+PgUp,Meta+Ctrl+Shift+PgUp,Move Active Task Manager Entry Backward
+move active task to right=Meta+Ctrl+Shift+PgDown,Meta+Ctrl+Shift+PgDown,Move Active Task Manager Entry Forward
 next activity=none,none,Walk through activities
 previous activity=none,none,Walk through activities (Reverse)
 repeat_action=none,none,Manually Invoke Action on Current Clipboard
@@ -384,11 +428,11 @@ _launch=Ctrl+Alt+B
 [services][com.bitwarden.desktop.desktop]
 _launch=Ctrl+Alt+K
 
+[services][io.github.rajko92.Kodo.desktop]
+QuickAdd=Ctrl+Alt+N\tMeta+N
+
 [services][md.obsidian.Obsidian.desktop]
 _launch=Ctrl+Alt+O
-
-[services][net.local.flatpak.desktop]
-_launch=Meta+N
 
 [services][nvim.desktop]
 _launch=Ctrl+Alt+M
@@ -398,6 +442,9 @@ _launch=Ctrl+Alt+P
 
 [services][org.kde.krunner.desktop]
 _launch=Meta\tSearch\tAlt+Space\tAlt+F2
+
+[services][org.kde.merkuro.calendar.desktop]
+_launch=Ctrl+Alt+C
 
 [services][org.kde.touchpadshortcuts.desktop]
 ToggleTouchpad=Touchpad Toggle\tMeta+Ctrl+Zenkaku Hankaku

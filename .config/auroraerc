@@ -1,2 +1,2 @@
-[ActiveAccentFrame]
-ButtonSize=0
+[kwin4_decoration_qml_activeaccentframe]
+customSize=4

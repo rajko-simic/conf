@@ -21,3 +21,6 @@
 	file-style = blue bold
 	file-decoration-style = none
 	blame-palette = black bright-black
+[hook "strip-claude"]
+	event = commit-msg
+	command = /home/rajko/.config/git/hooks/strip-claude-attribution
